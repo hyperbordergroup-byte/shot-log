@@ -733,11 +733,10 @@ textarea.form-input {
     padding: 0 6px;
     border: none;
     background: transparent;
-    color: var(--text2);
+    color: var(--text);
     text-align: left;
     cursor: grab;
   }
-  .sidebar-folder-open:hover { color: var(--text); }
   .sidebar-folder-icon { display: flex; color: var(--primary); flex-shrink: 0; }
   .sidebar-folder-name {
     min-width: 0;
